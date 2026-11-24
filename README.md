@@ -4,7 +4,7 @@
 
 A minimal implementation of Recursive Language Models (RLMs) using Deno and Pyodide.
 
-[GitHub](https://github.com/NeelContractor/my-fast-rlm) | [Documentation](docs/index.md)
+[GitHub](https://github.com/theneelbuilds/my-fast-rlm) | [Documentation](docs/index.md)
 
 ## What are RLMs
 
