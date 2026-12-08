@@ -14,8 +14,8 @@ dependencies = [
 ]
 
 [project.urls]
-Documentation = "https://github.com/NeelContractor/my-fast-rlm#readme"
-Repository = "https://github.com/NeelContractor/my-fast-rlm"
+Documentation = "https://github.com/theneelbuilds/my-fast-rlm#readme"
+Repository = "https://github.com/theneelbuilds/my-fast-rlm"
 "Original Paper" = "https://arxiv.org/abs/2512.24601"
 
 [project.optional-dependencies]

@@ -1,8 +1,7 @@
 site_name: fast-rlm
 site_description: Recursive Language Models
-site_url: https://neelcontractor.github.io/my-fast-rlm/
-repo_url: https://github.com/NeelContractor/my-fast-rlm
-repo_name: NeelContractor/my-fast-rlm
+repo_url: https://github.com/theneelbuilds/my-fast-rlm
+repo_name: theneelbuilds/my-fast-rlm
 
 theme:
   name: material
@@ -49,6 +48,8 @@ nav:
       - Quick Start: getting-started/quickstart.md
   - Guide:
       - Configuration: guide/configuration.md
+      - Model Backends: guide/backends.md
+      - Progress & Runtime: guide/runtime.md
       - Resumable Sessions: guide/sessions.md
       - Advanced Customization: guide/advanced.md
       - CLI Agents: guide/cli-agents.md

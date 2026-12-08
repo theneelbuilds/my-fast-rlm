@@ -222,4 +222,4 @@ A few rules mirror the Python-tool model:
 - **Server auth stays host-side.** Headers / spawn-env for a server are never shown to the model.
 - **stdio servers are not sandboxed.** A configured shell or filesystem server runs as a full-privilege host subprocess (and grants Deno `--allow-run`). Only point my-fast-rlm at servers you trust.
 
-See the [MCP servers section in the README](https://github.com/NeelContractor/my-fast-rlm#mcp-servers) and [`examples/mcp_wikipedia_research.py`](https://github.com/NeelContractor/my-fast-rlm/blob/main/examples/mcp_wikipedia_research.py) for a runnable two-server demo (web fetch + filesystem).
+See [`examples/mcp_wikipedia_research.py`](https://github.com/theneelbuilds/my-fast-rlm/blob/main/examples/mcp_wikipedia_research.py) for a runnable two-server demo (web fetch + filesystem).

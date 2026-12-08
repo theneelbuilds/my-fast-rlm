@@ -15,7 +15,7 @@ npm install -g deno
 ## Setup
 
 ```bash
-git clone https://github.com/NeelContractor/my-fast-rlm.git
+git clone https://github.com/theneelbuilds/my-fast-rlm.git
 cd my-fast-rlm
 ```
 
