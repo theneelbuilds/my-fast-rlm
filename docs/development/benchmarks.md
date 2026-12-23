@@ -2,6 +2,36 @@
 
 fast-rlm includes evaluation scripts under `benchmarks/` for testing against standard long-context datasets.
 
+## Offline Ledger Benchmark
+
+`benchmarks/ledger_benchmark.py` contains five fixed ledger reconciliation questions with hand-checked answers. It uses only the Python standard library and does not call a model.
+
+Print the prompts as JSON:
+
+```bash
+python3 benchmarks/ledger_benchmark.py prompts
+```
+
+Score a predictions file keyed by the five prompt IDs:
+
+```bash
+python3 benchmarks/ledger_benchmark.py score predictions.json
+```
+
+## Direct-Model Ledger Pilot
+
+`benchmarks/ledger_pilot.py` sends the same five ledger prompts directly to one or more OpenRouter models, without running the recursive agent. It runs as a dry run unless `--execute` is passed.
+
+```bash
+# Preview the requests and reservation cost
+python3 benchmarks/ledger_pilot.py openai/gpt-6-luna
+
+# Send the requests (requires RLM_MODEL_API_KEY)
+python3 benchmarks/ledger_pilot.py openai/gpt-6-luna --execute
+```
+
+The pilot enforces model price ceilings and a cumulative spending reservation cap, and records progress in `benchmarks/.ledger_pilot_journal.jsonl`. Keep that journal between runs so duplicate requests and prior spend are respected; it is gitignored.
+
 ## Setup
 
 Install benchmark dependencies:
